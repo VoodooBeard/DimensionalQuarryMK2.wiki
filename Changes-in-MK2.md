@@ -18,7 +18,7 @@ The list of Foci are as follows;
 * Lime - Emerald
 * White - Quartz
 
-Clay no longer has a Focus, but has a higher chance of generating that in the MK1 loot table.
+Clay no longer has a Focus, but now has a higher chance of generating than in the MK1 loot table.
 
 ### Animations
 The "Quarry Running" animation remains the same purple particle stream but once the Quarry Pick reaches 1 durability the quarry will show a Barrier Block symbol to indicate the quarry is no longer running.
