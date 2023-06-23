@@ -1,8 +1,8 @@
-### "Stone"
+### Stone
 * Stone / Cobblestone
 * Deepslate / Cobbled Deepslate
 
-### "Other Stone"
+### Other Stone
 * Andesite
 * Diorite
 * Granite
@@ -11,14 +11,14 @@
 * Smooth Basalt
 * Obsidian
 
-### "Non-Ore Blocks"
+### Non-Ore Blocks
 * Dirt
 * Sand / Red Sand
 * Gravel
 * Dripstone Blocks
 * Clay/Clay Block
 
-### "Ores"
+### Ores
 * Iron Ore / Raw Iron / Raw Iron Block
 * Copper Ore / Raw Copper / Raw copper Block
 * Gold Ore / Raw God / Raw Gold Block
