@@ -1,1 +1,1 @@
-Welcome to the DimensionalQuarryMK2 wiki!
+Welcome to the Dimensional Quarry MK2 wiki!
