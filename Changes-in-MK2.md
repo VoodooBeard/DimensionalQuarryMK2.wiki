@@ -1,9 +1,11 @@
 ### Quarry Pick
 The pickaxe used in the quarry can now be either Diamond or Netherite. The material makes no difference to blocks available, only the total possible durability.
 
+
 ### Quarry Pick Durability
 The quarry pick will now take item durability with each mining cycle and the quarry will stop mining when the pick reaches 1 durability.
 You can enchant the quarry pick with Unbreaking to reduce the chance of durability loss.
+
 
 ### Foci
 Using a Quarry Focus (Stained Glass), rather than clear glass, increases the chance of certain ores by 10x.
@@ -19,6 +21,7 @@ The list of Foci are as follows;
 * White - Quartz
 
 Clay no longer has a Focus, but now has a higher chance of generating than in the MK1 loot table.
+
 
 ### Animations
 The "Quarry Running" animation remains the same purple particle stream but once the Quarry Pick reaches 1 durability the quarry will show a Barrier Block symbol to indicate the quarry is no longer running.
