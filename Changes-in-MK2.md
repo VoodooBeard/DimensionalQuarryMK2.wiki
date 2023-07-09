@@ -27,3 +27,6 @@ Clay no longer has a Focus, but now has a higher chance of generating than in th
 The "Quarry Running" animation remains the same purple particle stream but once the Quarry Pick reaches 1 durability the quarry will show a Barrier Block symbol to indicate the quarry is no longer running.
 
 Due to the way Mojang have chosen to render particles, the animations will only be visible through a Focus (Stained Glass) if you are either using a mod like Sodium or the "Fabulous" graphics setting in vanilla.
+
+### Quarry Setup
+![image](https://github.com/VoodooBeard/DimensionalQuarryMK2/assets/20506267/aa5dda71-2343-4f4e-b3a2-ae3803381727)
