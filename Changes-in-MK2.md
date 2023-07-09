@@ -30,3 +30,8 @@ Due to the way Mojang have chosen to render particles, the animations will only 
 
 ### Quarry Setup
 ![image](https://github.com/VoodooBeard/DimensionalQuarryMK2/assets/20506267/aa5dda71-2343-4f4e-b3a2-ae3803381727)
+* Dragon Egg
+* Foci Glass
+* Dropper (Facing up)
+* Item Frame
+* Quarry Pickaxe
